@@ -1,0 +1,80 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Spinner to choose screen -->
+    <Spinner
+        android:id="@+id/spinnerScreens"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@+array/screens_array"/>
+
+    <!-- Sign Up Layout -->
+    <LinearLayout
+        android:id="@+id/layoutSignup"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone">
+
+        <TextView
+            android:text="Sign Up"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/etEmailSignup" android:hint="Email" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etUsernameSignup" android:hint="User Name" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etBranch" android:hint="Branch" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etDob" android:hint="D.O.B" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etPasswordSignup" android:hint="Password" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnSignup" android:text="Sign Up" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <!-- Sign In Layout -->
+    <LinearLayout
+        android:id="@+id/layoutSignin"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone">
+
+        <TextView
+            android:text="Sign In"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/etUsernameSignin" android:hint="User Name" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etPasswordSignin" android:hint="Password" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnSignin" android:text="Sign In" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnDeleteAcc" android:text="Delete Accnt" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnForgetPass" android:text="Forget Password" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <!-- Reset Layout -->
+    <LinearLayout
+        android:id="@+id/layoutReset"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone">
+
+        <TextView
+            android:text="Reset Password"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/etEmailReset" android:hint="Email" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etNewPassword" android:hint="New Password" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnDeleteReset" android:text="Delete" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnReset" android:text="Reset" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+</LinearLayout>

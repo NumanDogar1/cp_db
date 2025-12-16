@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">cp1</string>
+
+    <string-array name="screens_array">
+        <item>Sign Up</item>
+        <item>Sign In</item>
+        <item>Reset</item>
+    </string-array>
+</resources>
